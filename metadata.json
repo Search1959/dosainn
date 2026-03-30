@@ -1,0 +1,5 @@
+{
+  "name": "Dosa.Inn",
+  "description": "Kolkata's Most Loved South Indian Experience. Authentic vegetarian South Indian street food, crispy dosas, and filter coffee.",
+  "requestFramePermissions": ["geolocation"]
+}
